@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BASED Hair — шампунь та догляд для волосся</title>
+  <meta name="description" content="BASED Hair — сучасний бренд шампуню та догляду для волосся." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="promo-bar">
+    <span>Free shipping від 1500₴</span>
+    <span>60-day satisfaction guarantee</span>
+    <span>Clean formula · Sulfate free</span>
+  </div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">BASED<span>Hair</span></a>
+
+      <button class="burger" id="burger" aria-label="Відкрити меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#shop">Shop</a>
+        <a href="#routine">Routine</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#shop" class="cart-link">Cart <b id="cartCount">0</b></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="kicker">Premium non-toxic hair care</p>
+          <h1>Invest in your hair.</h1>
+          <p class="lead">
+            Шампунь і догляд для волосся, що очищує мʼяко, виглядає преміально
+            та підходить для щоденної рутини без важкого відчуття.
+          </p>
+          <div class="hero-buttons">
+            <a href="#shop" class="btn dark">Shop hair care</a>
+            <a href="#routine" class="btn light">Get your routine</a>
+          </div>
+          <div class="trust-row">
+            <div>★ ★ ★ ★ ★ <span>4.9/5</span></div>
+            <div>100k+ routines built</div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="bottle bottle-main">
+            <span class="cap"></span>
+            <div class="label">
+              <small>BASED</small>
+              <strong>Daily Shampoo</strong>
+              <em>Gentle & nourishing</em>
+            </div>
+          </div>
+          <div class="bottle bottle-side">
+            <span class="cap"></span>
+            <div class="label small">
+              <small>BASED</small>
+              <strong>Conditioner</strong>
+              <em>Softness & shine</em>
+            </div>
+          </div>
+          <div class="blob one"></div>
+          <div class="blob two"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefit-grid">
+        <div><span>01</span><strong>Sulfate free</strong><p>Мʼяке очищення без агресивного пересушування.</p></div>
+        <div><span>02</span><strong>Clean scent</strong><p>Свіжий аромат, який не перебиває парфум.</p></div>
+        <div><span>03</span><strong>Daily use</strong><p>Формула для регулярного використання.</p></div>
+        <div><span>04</span><strong>Salon look</strong><p>Мінімалістична упаковка, що виглядає дорого.</p></div>
+      </div>
+    </section>
+
+    <section id="shop" class="section shop-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Hair care collection</p>
+          <h2>Shop best sellers</h2>
+        </div>
+
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="care">Hair care</button>
+          <button class="filter-btn" data-filter="styling">Styling</button>
+          <button class="filter-btn" data-filter="sets">Sets</button>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal" data-category="care">
+            <div class="product-image shampoo"><span>BASED<br>SHAMPOO</span></div>
+            <div class="rating">★★★★★ <span>(1,447)</span></div>
+            <h3>Daily Shampoo</h3>
+            <p>Gentle & nourishing</p>
+            <div class="price">₴780</div>
+            <button class="add-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card reveal" data-category="care">
+            <div class="product-image conditioner"><span>BASED<br>CONDITIONER</span></div>
+            <div class="rating">★★★★★ <span>(680)</span></div>
+            <h3>Daily Conditioner</h3>
+            <p>Softness & frizz control</p>
+            <div class="price">₴760</div>
+            <button class="add-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card reveal" data-category="sets">
+            <div class="product-image duo"><span>SHOWER<br>DUO</span></div>
+            <div class="rating">★★★★★ <span>(389)</span></div>
+            <h3>Shower Duo</h3>
+            <p>Shampoo + Conditioner</p>
+            <div class="price"><del>₴1540</del> ₴1290</div>
+            <button class="add-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card reveal" data-category="styling">
+            <div class="product-image spray"><span>SEA SALT<br>SPRAY</span></div>
+            <div class="rating">★★★★★ <span>(1,971)</span></div>
+            <h3>Sea Salt Spray</h3>
+            <p>Beachy texture & volume</p>
+            <div class="price">₴690</div>
+            <button class="add-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card reveal" data-category="styling">
+            <div class="product-image clay"><span>HAIR<br>CLAY</span></div>
+            <div class="rating">★★★★★ <span>(1,720)</span></div>
+            <h3>Hair Clay</h3>
+            <p>Matte texture & strong hold</p>
+            <div class="price">₴820</div>
+            <button class="add-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card reveal" data-category="care">
+            <div class="product-image elixir"><span>HAIR<br>ELIXIR</span></div>
+            <div class="rating">★★★★★ <span>(389)</span></div>
+            <h3>Hair Elixir</h3>
+            <p>Boosts shine & softness</p>
+            <div class="price">₴940</div>
+            <button class="add-btn">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="routine" class="section routine-section">
+      <div class="container routine-card reveal">
+        <div>
+          <p class="kicker">Get your routine</p>
+          <h2>Your personal hair routine in 60 seconds.</h2>
+          <p>
+            Вибери тип волосся, бажаний ефект і частоту миття — сайт може вести
+            клієнта до персонального набору.
+          </p>
+        </div>
+        <form class="routine-form">
+          <select>
+            <option>Тип волосся</option>
+            <option>Тонке</option>
+            <option>Густе</option>
+            <option>Кучеряве</option>
+            <option>Сухе</option>
+          </select>
+          <select>
+            <option>Головна ціль</option>
+            <option>Обʼєм</option>
+            <option>Зволоження</option>
+            <option>Блиск</option>
+            <option>Контроль пухнастості</option>
+          </select>
+          <button type="button" class="btn dark">Build routine</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="ingredients" class="section ingredients">
+      <div class="container ingredient-grid">
+        <div class="reveal">
+          <p class="kicker">Clean formula</p>
+          <h2>Premium feel. Simple ingredients.</h2>
+          <p class="lead small-lead">
+            Зроблено для відчуття чистого волосся без жорсткого пересушення.
+            Можеш замінити ці інгредієнти на реальний склад свого шампуню.
+          </p>
+        </div>
+
+        <div class="ingredient-list">
+          <div class="ingredient reveal"><strong>Aloe extract</strong><span>Заспокоює шкіру голови</span></div>
+          <div class="ingredient reveal"><strong>Panthenol</strong><span>Підтримує мʼякість і блиск</span></div>
+          <div class="ingredient reveal"><strong>Rice protein</strong><span>Допомагає візуально ущільнити волосся</span></div>
+          <div class="ingredient reveal"><strong>Clean fragrance</strong><span>Легкий свіжий аромат</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Reviews</p>
+          <h2>Loved by everyday routines</h2>
+        </div>
+
+        <div class="review-grid">
+          <article class="review reveal">
+            <div>★★★★★</div>
+            <p>“Волосся після миття не пересушене, запах дуже чистий і дорогий.”</p>
+            <strong>Максим</strong>
+          </article>
+          <article class="review reveal">
+            <div>★★★★★</div>
+            <p>“Класний мінімалістичний вигляд, хочеться поставити у ванній на видне місце.”</p>
+            <strong>Олег</strong>
+          </article>
+          <article class="review reveal">
+            <div>★★★★★</div>
+            <p>“Шампунь добре піниться і не залишає важкості біля коренів.”</p>
+            <strong>Андрій</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container cta-card reveal">
+        <p class="kicker">Limited time offer</p>
+        <h2>Buy any set & get 15% off.</h2>
+        <p>Промо-блок можна змінити під реальну акцію бренду.</p>
+        <a href="#shop" class="btn dark">Shop now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo">BASED<span>Hair</span></a>
+        <p>Clean hair care for better everyday routines.</p>
+      </div>
+      <div>
+        <strong>Shop</strong>
+        <a href="#shop">Shampoo</a>
+        <a href="#shop">Conditioner</a>
+        <a href="#shop">Sets</a>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <a href="mailto:hello@basedhair.com">hello@basedhair.com</a>
+        <a href="tel:+380000000000">+38 000 000 00 00</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
